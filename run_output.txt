@@ -1,0 +1,16 @@
+seed=7, images=['grace_hopper', 'mri_slice', 'terrain'], crop=256x256, TV iterations=60
+
+sigma=10: noisy input  PSNR=28.65 dB  SSIM=0.650
+  wiener           best param=3: PSNR=32.06 dB  SSIM=0.781  (per image PSNR: 31.48, 32.87, 31.82)
+  haar_cycle_spin  best param=1.0: PSNR=31.76 dB  SSIM=0.767  (per image PSNR: 31.31, 32.56, 31.42)
+  tv               best param=5: PSNR=32.40 dB  SSIM=0.787  (per image PSNR: 31.92, 33.19, 32.08)
+
+sigma=25: noisy input  PSNR=20.81 dB  SSIM=0.340
+  wiener           best param=5: PSNR=26.66 dB  SSIM=0.604  (per image PSNR: 26.44, 26.58, 26.96)
+  haar_cycle_spin  best param=1.5: PSNR=26.27 dB  SSIM=0.586  (per image PSNR: 26.12, 26.18, 26.51)
+  tv               best param=20: PSNR=27.43 dB  SSIM=0.646  (per image PSNR: 27.49, 27.02, 27.78)
+
+sigma=50: noisy input  PSNR=15.09 dB  SSIM=0.158
+  wiener           best param=7: PSNR=23.20 dB  SSIM=0.472  (per image PSNR: 23.07, 22.01, 24.52)
+  haar_cycle_spin  best param=1.5: PSNR=22.72 dB  SSIM=0.430  (per image PSNR: 22.58, 21.78, 23.81)
+  tv               best param=40: PSNR=23.91 dB  SSIM=0.528  (per image PSNR: 24.10, 22.43, 25.21)
